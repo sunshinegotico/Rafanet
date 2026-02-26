@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+</head>
+<body class="bg-body-secondary">
+
+<div class="container my-5 bg-dark text-white rounded-4 p-4 p-sm-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <h4 class="mb-4">Endereço de cobrança</h4>
+            <form action="" class="needs-validation">
+                <div class="row g-3">
+                    <div class="col-sm-6"><label for="fname" class="form-label">primeiro nome</label><input type="text" class="form-control" id="fname"></div>
+                    <div class="col-sm-6"><label for="lname" class="form-label">sobrenome</label><input type="text" class="form-control" id="lname"></div>
+                    <div class="col-12"><label for="user" class="form-label">nome de usuário</label><input type="text" class="form-control" id="user" placeholder="nome de usuário"></div>
+                    <div class="col-12"><label for="email" class="form-label">e-mail</label><input type="text" class="form-control" id="email" placeholder="seunome@exemplo.com"></div>
+                    <div class="col-12"><label for="addr" class="form-label">endereço</label><input type="text" class="form-control" id="addr" placeholder="123 rua principal"></div>
+                    <div class="col-md-6"><label for="pais" class="form-label">país</label>
+                        <select name="" id="pais" class="form-select">
+                            <option value="">Escolher...</option>
+                            <option value="BR">Brasil</option>
+                            <option value="AR">Argentina</option>
+                            <option value="US">EUA</option>
+                            <option value="PT">Portugal</option>
+                            <option value="FR">França</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6"><label for="est" class="form-label">estado</label>
+                        <select name="" id="est" class="form-select">
+                            <option value="">Escolher...</option>
+                            <option value="">São Paulo</option>
+                            <option value="">Rio de Janeiro</option>
+                            <option value="">Buenos Aires</option>
+                            <option value="">Califórnia</option>
+                            <option value="">Lisboa</option>
+                        </select>
+                    </div>
+                </div>
+                <hr class="my-4 text-secondary">
+                <div class="form-check mb-2"><input type="checkbox" name="" id="same" class="form-check-input"><label for="same" class="form-check-label">o endereço de entrega é o mesmo...</label></div>
+                <div class="form-check"><input type="checkbox" name="" id="save" class="form-check-input"><label for="save" class="form-check-label">guarde esta informação...</label></div>
+            </form>
+            <hr class="my-4 text-secondary">
+            <h3 class="mb-3">Pagamento</h3>
+            <div class="my-3">
+                <div class="form-check"><input type="radio" name="pay" id="cc" class="form-check-input" checked="checked"><label for="cc" class="form-check-label">Cartão de crédito</label></div>
+                <div class="form-check"><input type="radio" name="pay" id="db" class="form-check-input"><label for="db" class="form-check-label">cartão de débito</label></div>
+                <div class="form-check"><input type="radio" name="pay" id="pp" class="form-check-input"><label for="pp" class="form-check-label">PayPal</label></div>
+            </div>
+            <div class="row gy-3">
+                <div class="col-md-6"><label for="" class="form-label">Nome no cartão</label><input type="text" class="form-control"><small class="text-light opacity-75">nome completo conforme consta no cartão</small></div>
+                <div class="col-md-6"><label for="" class="form-label">número do cartão</label><input type="text" class="form-control"></div>
+                <div class="col-md-3"><label for="" class="form-label">Validade</label><input type="text" class="form-control"></div>
+                <div class="col-md-3"><label for="" class="form-label">CVV</label><input type="text" class="form-control"></div>
+            </div>
+            <hr class="my-4 text-secondary">
+            <button class="w-100 btn btn-primary btn-lg" type="submit">Continuar para o checkout</button>
+        </div>
+    </div>
+</div>
+   
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        .container.my-5.bg-dark.text-white.rounded-4.p-4.p-sm-5>.row.justify-content-center>.col-md-10>h4.mb-4{Endereço de cobrança}+form.needs-validation>.row.g-3>(.col-sm-6>label.form-label[for="fname"]{primeiro nome}+input.form-control#fname)+(.col-sm-6>label.form-label[for="lname"]{sobrenome}+input.form-control#lname)+(.col-12>label.form-label[for="user"]{nome de usuário}+input.form-control#user[placeholder="nome de usuário"])+(.col-12>label.form-label[for="email"]{e-mail}+input.form-control#email[placeholder="seunome@exemplo.com"])+(.col-12>label.form-label[for="addr"]{endereço}+input.form-control#addr[placeholder="123 rua principal"])+(.col-md-6>label.form-label[for="pais"]{país}+select.form-select#pais>(option[value=""]{Escolher...}+option[value="BR"]{Brasil}+option[value="AR"]{Argentina}+option[value="US"]{EUA}+option[value="PT"]{Portugal}+option[value="FR"]{França}))+(.col-md-6>label.form-label[for="est"]{estado}+select.form-select#est>(option[value=""]{Escolher...}+option{São Paulo}+option{Rio de Janeiro}+option{Buenos Aires}+option{Califórnia}+option{Lisboa}))^hr.my-4.text-secondary+(.form-check.mb-2>input:checkbox.form-check-input#same+label.form-check-label[for="same"]{o endereço de entrega é o mesmo...})+(.form-check>input:checkbox.form-check-input#save+label.form-check-label[for="save"]{guarde esta informação...})^hr.my-4.text-secondary+h3.mb-3{Pagamento}+.my-3>(.form-check>input:radio.form-check-input#cc[name="pay"][checked]+label.form-check-label[for="cc"]{Cartão de crédito})+(.form-check>input:radio.form-check-input#db[name="pay"]+label.form-check-label[for="db"]{cartão de débito})+(.form-check>input:radio.form-check-input#pp[name="pay"]+label.form-check-label[for="pp"]{PayPal})^.row.gy-3>(.col-md-6>label.form-label{Nome no cartão}+input.form-control+small.text-light.opacity-75{nome completo conforme consta no cartão})+(.col-md-6>label.form-label{número do cartão}+input.form-control)+(.col-md-3>label.form-label{Validade}+input.form-control)+(.col-md-3>label.form-label{CVV}+input.form-control)^hr.my-4.text-secondary+button.w-100.btn.btn-primary.btn-lg[type="submit"]{Continuar para o checkout}
+</body>
+</html>
